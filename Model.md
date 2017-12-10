@@ -1,6 +1,6 @@
 # The Model
 
-Models and documents have a schema, but the model can't support itself in the MongoDB.
+Models and documents have a schema, but the model can't save itself in the MongoDB.
 Usually the model is used to describe separate duplicate entities.
 
 ```python

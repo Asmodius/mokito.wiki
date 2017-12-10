@@ -31,11 +31,11 @@ class MyDoc(Document):
         'bar': None
     }
 ```
-In this example, `bar` can be of any above types except a mokito.Model and 
-mokito.Document.
+In this example, `bar` can be of any types as described above except a 
+mokito.Model and mokito.Document.
 
 ## Simple fields
-When you setting a field defined as bool, int, float or str the value is 
+When you set a field defined as bool, int, float or str the value will be 
 automatically converted to the specified type:
 ```python
 >>> doc = MyDoc()
@@ -52,7 +52,7 @@ well.
 
 ### Dict
 
-Python's dict syntax `{}` is used for describing nested structure::
+Python's dict syntax `{}` is used for describing nested structure:
 ```python
 class Author(Document):
     scheme = {
@@ -85,7 +85,7 @@ The basic way to use a list is with no validation of its contents:
 'tags': list
 ```
 In this example, the `tags` value must be a list but the contents of 
-`tags` can be anything at all.
+`tags` can be anything.
 To convert the contents of a list, you use Python's list syntax `[]` instead:
 ```python
 'tags': [str]

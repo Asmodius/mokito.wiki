@@ -30,8 +30,8 @@ class Author(mokito.Document):
         }
     }
 ```
-The `structure` is simply a dictionary with python type. In this example,
-`mail`, `name.first`, `name.last` must be a string and `age` must be an int.
+The `scheme` is simply a dictionary with python type. In this example, `mail`,
+`name.first`, `name.last` must be a string and `age` must be an int.
 For more information, see [scheme](Scheme).
 
 ## `__database__`
@@ -51,7 +51,7 @@ defined, Mokito get collection name from class name.
 >>> print(saved)
 ... True
 ```
-All fields in the new document will be equal to `None`
+All fields in the new document will be equaled to `None`
 
 ## Querying the Database
 
