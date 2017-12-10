@@ -166,6 +166,7 @@ class Manager(Document):
     }
 ```
 Both of these variants are equivalent.
+For more information, see [Model](Model).
 
 ## mokito.Document
 Mokito has optional support for MongoDB's dbref features.
@@ -200,3 +201,4 @@ The changes will be written to the MongoDB only after you save the author
 ```python
 yield post['author'].save()
 ```
+For more information, see [Document](Document).
